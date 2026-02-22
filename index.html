@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+Task
+</title>
+
+<meta lang = "eng-US">
+<meta charset = "UTF-8">
+<meta name = "viewport" content = "width=device-width, initial-scale=1">
+<link rel = "stylesheet" href = "style.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+
+<script>
+
+function display()
+{var text = document.getElementById("code").value;
+var result = document.getElementById("answer");
+result.innerHTML = text;
+
+var btn = document.getElementById("run_btn");
+var fieldset_one = document.getElementById("ground");
+var fieldset_two = document.getElementById("ground_two");
+var btn_two = document.getElementById("return_btn");
+
+fieldset_one.style.display = "none";
+btn.style.display = "none";
+fieldset_two.style.display = "block";
+fieldset_two.setAttribute("class","animate__animated animate__slideInRight");
+return_btn.style.display = "block";
+return_btn.setAttribute("class","animate__animated animate__slideInUp");}
+
+
+function back()
+{var btn = document.getElementById("run_btn");
+var fieldset_one = document.getElementById("ground");
+var fieldset_two = document.getElementById("ground_two");
+var btn_two = document.getElementById("return_btn");
+
+fieldset_two.style.display = "none";
+btn_two.style.display = "none";
+fieldset_one.style.display = "block";
+fieldset_one.setAttribute("class","animate__animated animate__slideInLeft");
+run_btn.style.display = "block";
+run_btn.setAttribute("class","animate__animated animate__slideInUp");}
+
+</script>
+
+</head>
+<body>
+
+<!--start header coding-->
+
+<header id = "heading">
+<h1 id = "title">NP Text Editor Ver. 1.0.0.</h1>
+</header>
+
+<!--end header coding-->
+
+<!--start fieldset coding-->
+
+<fieldset id = "ground">
+<legend>
+<h1>TYPE YOUR CODE HERE</h1>
+</legend>
+
+
+<textarea id = "code">
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+NP Text Editor
+</title>
+
+<meta lang = "eng-US">
+<meta charset = "UTF-8">
+<meta name = "viewport" content = "width=device-width, initial-scale=1">
+
+</head>
+<body>
+
+</body>
+</html>
+
+
+</textarea>
+</fieldset>
+
+<!--end fieldset coding-->
+
+<button id = "run_btn" onclick = "display()">Run Code !</button>
+
+
+<!--start fieldset 2 coding-->
+
+<fieldset  id = "ground_two">
+<legend>
+<h1>YOUR CODE RESULT</h1>
+</legend>
+<div id = "answer">
+
+</div>
+</fieldset>
+
+<!--end fieldset 2 coding-->
+
+<button id = "return_btn" onclick = "back()">Return to code !</button>
+
+</body>
+</html>

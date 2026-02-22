@@ -1,0 +1,57 @@
+@charset - "UTF-8";
+
+*{margin : 0px; padding : 0px; box-sizing : border-box;}
+
+
+/*start header coding*/
+
+#heading {width : 1315px; height : 80px; background : blue; padding : 20px;}
+
+#title {text-align : center; color : white; font-family : Sitka Heading; font-size : 35px;}
+
+/*end header coding*/
+
+
+/*start fieldset coding*/
+
+#ground {width : 1000px; height : 480px; margin-top : 30px; margin-left : 150px; display : block;}
+
+
+#code {width : 1000px; height : 440px; padding : 10px; font-size : 15px; border : none;}
+
+ 
+
+/*end fieldset coding*/
+
+#run_btn {width : 100px; height : 30px; border : 2px solid black; background : inherit; margin-left : 600px;
+margin-top : 15px; display : block;}
+
+
+/*start fieldset 2 coding*/
+
+#ground_two {width : 1000px; height : 480px; margin-top : 30px; margin-left : 150px; display : none;}
+
+#answer {width : 1000px; height : 440px;  margin : 0px auto; padding : 10px;}
+
+/*end fieldset 2 coding*/
+
+
+#return_btn {width : 130px; height : 30px; border : 2px solid black; background : inherit; margin-left : 600px;
+margin-top : 15px; display : none;}
+
+/*start media query coding*/
+
+@media only screen and (max-width : 600px)
+{#heading{width : 400px; height : 40px;}
+#title {font-size : 20px; margin-top : -10px;}
+#ground {width : 250px; height : 250px; padding : 0px; margin : 0px; margin-left : 10px; }
+h1 {font-size : 15px;}
+#code {width : 320px; height : 200px; font-size : 10px; padding : 0px; margin : 0px;}
+#run_btn {margin-left : 150px; width : 80px; height : 20px;}
+
+#ground_two {width : 200px; height : 250px; padding : 0px; margin : 0px;}
+h1 {font-size : 15px;}
+#answer {width : 320px; height : 250px;}
+#return_btn {margin-left : 150px; width : 110px; }}
+
+/*end media query coding*/
